@@ -33,7 +33,7 @@ allprojects {
             url = uri('https://maven.pkg.github.com/mitek-systems/misnap-android')
             credentials {
                 username = "infojijo"
-                password = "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"
+                password = "REPLACE_SECRET"
             }
         }
         mavenLocal()
@@ -45,7 +45,3 @@ task clean(type: Delete) {
     delete files("${project.rootDir}/.detekt/reports")
     delete files("${project.rootDir}/.lint/reports")
 }
-
-
-
-

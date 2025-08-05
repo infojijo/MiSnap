@@ -20,6 +20,20 @@
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
         </activity>
+        
+        <!-- Settings activity that appears in system settings -->
+        <activity
+            android:name="com.miteksystems.misnap.sampleapp.AppSettingsActivity"
+            android:label="App Settings"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.APPLICATION_PREFERENCES" />
+                <category android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+            <meta-data
+                android:name="android.app.shortcuts"
+                android:resource="@xml/app_settings" />
+        </activity>
     </application>
 
 </manifest>
